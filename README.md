@@ -1,5 +1,5 @@
 # Armando-dev
-# ¡Hola! 👋 Soy Armando Ramirez Ortega
+# ¡Hola! 👋 Soy Armando Ramirez Ortega.
 
 Estudié desarrollo de software y estoy formándome como desarrollador full-stack.
 
