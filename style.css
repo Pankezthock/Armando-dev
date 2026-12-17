@@ -1,0 +1,144 @@
+/* ==========================================================
+   VARIABLES DE COLOR
+   Defínelas una vez aquí arriba y úsalas en todo el archivo.
+   Para cambiar el look de tu página, empieza por estos valores.
+   ========================================================== */
+:root {
+  --fondo: #f4f7fa;      /* color de fondo de la página */
+  --tinta: #1b2733;      /* color del texto principal */
+  --suave: #55636f;      /* texto secundario */
+  --acento: #0f6e7a;     /* enlaces y detalles */
+  --linea: #d5dde5;      /* líneas separadoras */
+}
+
+/* Si la persona usa modo oscuro en su dispositivo, cambiamos los colores */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #141c24;
+    --tinta: #e8eef3;
+    --suave: #9fb0bd;
+    --acento: #5cc4d1;
+    --linea: #2b3947;
+  }
+}
+
+/* ==========================================================
+   AJUSTES GENERALES
+   ========================================================== */
+
+/* box-sizing evita sorpresas al calcular anchos y márgenes */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: "Source Sans 3", system-ui, sans-serif; /* si falla la primera, usa la siguiente */
+  font-size: 1.125rem;   /* 18px: cómodo para leer */
+  line-height: 1.6;      /* espacio entre líneas */
+
+  /* Centramos el contenido y limitamos su ancho para que las líneas no sean larguísimas */
+  max-width: 42rem;
+  margin-inline: auto;
+  padding: 3rem 1.5rem;
+}
+
+/* ==========================================================
+   TÍTULOS
+   ========================================================== */
+h1,
+h2,
+h3 {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 8vw, 4rem); /* crece o se reduce según el tamaño de pantalla */
+  font-weight: 800;
+  margin: 0 0 0.75rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin: 0 0 0.25rem;
+}
+
+/* ==========================================================
+   ESTRUCTURA
+   ========================================================== */
+.cabecera {
+  padding-bottom: 2rem;
+  border-bottom: 2px solid var(--acento);
+  margin-bottom: 2.5rem;
+}
+
+.subtitulo {
+  font-size: 1.3rem;
+  color: var(--suave);
+  margin: 0;
+  max-width: 34rem;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+/* ==========================================================
+   LISTAS Y PROYECTOS
+   ========================================================== */
+.lista {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.lista li {
+  margin-bottom: 0.35rem;
+}
+
+.aviso {
+  color: var(--suave);
+  border-left: 3px solid var(--linea);
+  padding-left: 1rem;
+}
+
+.proyecto {
+  padding: 1rem 0;
+  border-top: 1px solid var(--linea);
+}
+
+/* ==========================================================
+   ENLACES
+   ========================================================== */
+a {
+  color: var(--acento);
+  text-underline-offset: 0.2em;
+}
+
+/* Cuando alguien navega con el teclado, se ve dónde está */
+a:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: 3px;
+}
+
+/* ==========================================================
+   PIE DE PÁGINA
+   ========================================================== */
+.pie {
+  border-top: 1px solid var(--linea);
+  padding-top: 1.5rem;
+  color: var(--suave);
+  font-size: 0.95rem;
+}
